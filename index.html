@@ -4,21 +4,119 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Projeto Final DevOps</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            background:#f4f6f9;
+            color:#333;
+        }
+
+        header{
+            background:#1f2937;
+            color:white;
+            text-align:center;
+            padding:40px;
+        }
+
+        header h1{
+            margin-bottom:10px;
+        }
+
+        .container{
+            max-width:1000px;
+            margin:30px auto;
+            padding:20px;
+        }
+
+        .card{
+            background:white;
+            padding:25px;
+            border-radius:10px;
+            box-shadow:0 2px 10px rgba(0,0,0,0.1);
+            margin-bottom:20px;
+        }
+
+        .tecnologias{
+            display:grid;
+            grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+            gap:15px;
+        }
+
+        .tech{
+            background:#2563eb;
+            color:white;
+            padding:20px;
+            text-align:center;
+            border-radius:8px;
+            font-weight:bold;
+        }
+
+        footer{
+            text-align:center;
+            padding:20px;
+            background:#1f2937;
+            color:white;
+            margin-top:30px;
+        }
+    </style>
 </head>
+
 <body>
 
-    <h1>Projeto Final DevOps</h1>
+<header>
+    <h1>🚀 Projeto Final DevOps</h1>
+    <p>Implementação de CI/CD com GitHub Actions e Cloudflare Pages</p>
+</header>
 
-    <p>Site publicado automaticamente utilizando CI/CD.</p>
+<div class="container">
 
-    <h2>Tecnologias Utilizadas</h2>
+    <div class="card">
+        <h2>Sobre o Projeto</h2>
+        <br>
+        <p>
+            Este projeto demonstra a implementação de uma pipeline CI/CD
+            utilizando GitHub Actions para automação e Cloudflare Pages
+            para publicação automática de aplicações web.
+        </p>
+    </div>
 
-    <ul>
-        <li>Git</li>
-        <li>GitHub</li>
-        <li>GitHub Actions</li>
-        <li>Cloudflare Pages</li>
-    </ul>
+    <div class="card">
+        <h2>Tecnologias Utilizadas</h2>
+        <br>
+
+        <div class="tecnologias">
+            <div class="tech">Git</div>
+            <div class="tech">GitHub</div>
+            <div class="tech">GitHub Actions</div>
+            <div class="tech">Cloudflare Pages</div>
+            <div class="tech">Docker</div>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>Pipeline CI/CD</h2>
+        <br>
+        <ol>
+            <li>Desenvolvimento local.</li>
+            <li>Commit para o GitHub.</li>
+            <li>Execução automática da pipeline.</li>
+            <li>Validação do projeto.</li>
+            <li>Deploy automático no Cloudflare Pages.</li>
+        </ol>
+    </div>
+
+</div>
+
+<footer>
+    Projeto Final DevOps • GitHub Actions + Cloudflare Pages
+</footer>
 
 </body>
 </html>
